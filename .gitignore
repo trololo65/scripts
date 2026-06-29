@@ -1,0 +1,6 @@
+config.json
+*.xlsx
+__pycache__/
+*.pyc
+.venv/
+venv/

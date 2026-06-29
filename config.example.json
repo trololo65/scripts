@@ -1,0 +1,21 @@
+{
+  "wb_token": "YOUR_DEVELOPER_TOKEN",
+  "authorization_v3": "YOUR_AUTHORIZEV3_JWT",
+  "cookie": "external-locale=ru; ...",
+  "wb_seller_lk": "YOUR_WB_SELLER_LK_JWT",
+  "root_version": "v1.99.2",
+  "referer": "https://seller.wildberries.ru/",
+  "excel_filename": "supplies.xlsx",
+  "request_interval_seconds": 10,
+  "error_retry_interval_seconds": 60,
+  "supplies_request": {
+    "dates": [
+      {
+        "from": "2025-09-01",
+        "till": "2026-06-29",
+        "type": "factDate"
+      }
+    ],
+    "statusIDs": [5]
+  }
+}
